@@ -1,0 +1,15 @@
+{
+  "name": "codecritters-quest",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A playful coding learning game for Grade 1-3 beginners with accounts, difficulty tiers, audio read-aloud, live friends progress, and a Teacher Command Center.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  },
+  "keywords": ["kids", "coding", "education", "game", "netlify"],
+  "license": "MIT"
+}
